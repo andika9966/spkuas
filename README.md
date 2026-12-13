@@ -1,0 +1,2 @@
+# spkuas
+Tugas akhir
